@@ -11,3 +11,5 @@ My plans for this wiki are as follows:
 - [ ] Add multimedia content as i'm able / have time to support the above pages.
 
 I'll add to this content as much as / as often as possible. Thank you for your continued patience.
+
+A brief-ish (~10 mins) walkthrough of my current version of my factory can be found on [YouTube](https://youtu.be/2Id5shiCwyU).
